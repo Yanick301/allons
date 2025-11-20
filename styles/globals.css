@@ -4,27 +4,30 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Sublime Luxury Palette - Warm Off-Whites, Deep Blacks, Subtle Gold */
+  /* Brand-informed palette (based on provided logo) */
+  --brand-dark: #2b2b2b; /* Charcoal from logo */
+  --brand-rose: #d9a19a; /* Muted rose/coral from logo */
+
   --background: oklch(0.98 0.01 90); /* Warm Cream/Off-White */
-  --foreground: oklch(0.15 0.02 85); /* Soft Charcoal Black */
+  --foreground: var(--brand-dark); /* Soft Charcoal Black */
 
   --card: oklch(0.99 0.005 90);
-  --card-foreground: oklch(0.15 0.02 85);
+  --card-foreground: var(--brand-dark);
 
   --popover: oklch(0.99 0.005 90);
-  --popover-foreground: oklch(0.15 0.02 85);
+  --popover-foreground: var(--brand-dark);
 
-  --primary: oklch(0.15 0.02 85);
+  --primary: var(--brand-dark);
   --primary-foreground: oklch(0.98 0.01 90);
 
   --secondary: oklch(0.94 0.01 90); /* Light warm gray */
-  --secondary-foreground: oklch(0.15 0.02 85);
+  --secondary-foreground: var(--brand-dark);
 
   --muted: oklch(0.96 0.01 90);
   --muted-foreground: oklch(0.55 0.02 85);
 
-  --accent: oklch(0.75 0.12 75); /* Muted Antique Gold */
-  --accent-foreground: oklch(0.15 0.02 85);
+  --accent: var(--brand-rose); /* Accent uses the shop's rose color */
+  --accent-foreground: oklch(0.98 0.01 90);
 
   --destructive: oklch(0.55 0.22 25);
   --destructive-foreground: oklch(0.98 0.01 90);
@@ -68,7 +71,7 @@
   --muted: oklch(0.18 0.01 85);
   --muted-foreground: oklch(0.65 0.01 90);
 
-  --accent: oklch(0.75 0.12 75);
+  --accent: #d9a19a; /* Keep rose as accent in dark mode too */
   --accent-foreground: oklch(0.1 0.01 85);
 
   --destructive: oklch(0.45 0.22 25);

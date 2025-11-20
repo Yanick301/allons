@@ -1,4 +1,5 @@
 import { Product } from "../types"
+import REAL_PRODUCTS from "./realProducts"
 
 export const BRANDS = [
   "Hugo Boss",
@@ -21,7 +22,7 @@ const withTranslations = (de: { name: string; description: string }, en: { name:
   pt: en,
 })
 
-export const PRODUCTS: Product[] = [
+const EXISTING_PRODUCTS: Product[] = [
   {
     id: "prod-hugo-suit",
     sku: "EZ-1001",
@@ -306,6 +307,34 @@ export const PRODUCTS: Product[] = [
   },
 ]
 
-export const getProductsByCategory = (category: string) => PRODUCTS.filter((p) => p.category === category)
+export const PRODUCTS: Product[] = [...EXISTING_PRODUCTS, ...REAL_PRODUCTS]
+
+const createPlaceholder = (category: string, index: number) => ({
+  id: `placeholder-${category}-${index}`,
+  sku: `PL-${category.slice(0,3).toUpperCase()}-${index}`,
+  name: `Placeholder ${category} item ${index}`,
+  description: `Description du produit placeholder pour la catégorie ${category}. À remplacer par la vraie description.`,
+  price: 99 + (index % 10) * 5,
+  category,
+  images: [`/product-images/placeholder-${category}-${index}.svg`, "/placeholder.svg"],
+  sizes: ["One Size"],
+  colors: [{ label: "Default", value: "#2b2b2b" }],
+  brand: "EZCENTIALS",
+  rating: 4.0,
+  reviews: 0,
+})
+
+export const getProductsByCategory = (category: string) => {
+  const items = PRODUCTS.filter((p) => p.category === category)
+  if (items.length >= 50) return items.slice(0, 50)
+
+  const placeholders: any[] = []
+  const needed = 50 - items.length
+  for (let i = 1; i <= needed; i++) {
+    placeholders.push(createPlaceholder(category, i))
+  }
+
+  return [...items, ...placeholders]
+}
 export const getFeaturedProducts = () => PRODUCTS.filter((p) => p.isNew).slice(0, 8)
 export const getProductById = (id: string) => PRODUCTS.find((p) => p.id === id)
