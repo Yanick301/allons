@@ -1,0 +1,224 @@
+[00:00:04.200] Server  WARN     ⚠ Minimum recommended TypeScript version is v5.1.0, older versions can potentially be incompatible with Next.js. Detected: 5.0.2
+[00:00:04.957] Server  LOG      ✓ Ready in 3.2s
+[00:08:31.450] Server  LOG      ○ Compiling / ...
+[00:10:55.502] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:55.502] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <SegmentViewNode type="page" pagePath="page.tsx">
+      <SegmentTrieNode>
+      <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+        <Home params={Promise} searchParams={Promise}>
+          <div className="min-h-scre..." ref={{current:null}}>
+            <section>
+            <section>
+            <section>
+            <section>
+            <section className="py-32 px-4...">
+              <div className="container ...">
+                <div>
+                <div className="grid grid-...">
+                  <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} ...>
+                    <div style={{opacity:0, ...}} ref={function useMotionRef.useCallback}>
+                      <ProductCard product={{id:"prod-0", ...}}>
+                        <div className="group rela...">
+                          ...
+                            <a className="relative b..." ref={function} onClick={function onClick} ...>
+                              <img
++                               alt="Loewe Wool Coat"
+-                               alt="Hugo Boss Wool Coat"
+                                fetchPriority={undefined}
+                                loading={undefined}
+                                width={undefined}
+                                height={undefined}
+                                decoding="async"
+                                data-nimg="fill"
+                                className="object-cover object-center transition-transform duration-700 ease-out group..."
+                                style={{position:"absolute",height:"100%",width:"100%",left:0,top:0,right:0,bottom:0,objectFit:undefined, ...}}
+                                sizes={undefined}
+                                srcSet={undefined}
+                                src="https://picsum.photos/seed/0-1/800/1000"
+                                ref={function}
+                                onLoad={function onLoad}
+                                onError={function onError}
+                              >
+                              ...
+                              <div className="absolute i...">
+                                <img
++                                 alt="Loewe Wool Coat"
+-                                 alt="Hugo Boss Wool Coat"
+                                  fetchPriority={undefined}
+                                  loading="lazy"
+                                  width={undefined}
+                                  height={undefined}
+                                  decoding="async"
+                                  data-nimg="fill"
+                                  className="object-cover object-center"
+                                  style={{position:"absolute",height:"100%",width:"100%",left:0,top:0,right:0,bottom:0,objectFit:undefined, ...}}
+                                  sizes={undefined}
+                                  srcSet={undefined}
+                                  src="https://picsum.photos/seed/0-2/800/1000"
+                                  ref={function}
+                                  onLoad={function onLoad}
+                                  onError={function onError}
+                                >
+                          <div className="flex justi...">
+                            <div>
+                              <h3 className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-1">
++                               Loewe
+-                               Hugo Boss
+                              ...
+                            ...
+                  ...
+                ...
+            ...
+    ...
+
+[00:10:55.502] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[00:12:21.768] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:12:39.188] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:39.882] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/brands" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
++                         lang="en"
+-                         lang="fr"
+-                         className="translated-ltr"
+                        >
+                  ...
+
+[00:13:00.212] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:30.246] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:22:04.463] Server  LOG      ✓ Compiled in 11.5s
+[00:22:52.663] Server  LOG      ✓ Compiled in 1017ms
+[00:22:58.418] Server  LOG      ✓ Compiled in 273ms
+[00:23:17.161] Server  LOG      ✓ Compiled in 8.1s
+[00:23:19.189] Browser ERROR   ./i18n/translations.ts
+Code generation for chunk item errored
+An error occurred while generating the chunk item [project]/i18n/translations.ts [app-client] (ecmascript)
+
+Caused by:
+- Expected export to be in eval context "translations" ImportMap { imports: {}, namespace_imports: {}, reexports: [], references: {}, has_imports: false, has_exports: false, has_top_level_await: false, strict: false, attributes: {}, full_star_imports: {}, exports: {} }
+
+Debug info:
+- An error occurred while generating the chunk item [project]/i18n/translations.ts [app-client] (ecmascript)
+- Execution of <ModuleChunkItem as EcmascriptChunkItem>::content_with_async_module_info failed
+- Execution of *EcmascriptChunkItemContent::new failed
+- Execution of EcmascriptModuleContent::new failed
+- Expected export to be in eval context "translations" ImportMap { imports: {}, namespace_imports: {}, reexports: [], references: {}, has_imports: false, has_exports: false, has_top_level_await: false, strict: false, attributes: {}, full_star_imports: {}, exports: {} }
+
+Import traces:
+  Client Component Browser:
+    ./i18n/translations.ts [Client Component Browser]
+    ./context/LanguageContext.tsx [Client Component Browser]
+    ./components/Layout/Footer.tsx [Client Component Browser]
+    ./components/Layout/Footer.tsx [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./i18n/translations.ts [Client Component SSR]
+    ./context/LanguageContext.tsx [Client Component SSR]
+    ./components/Layout/Footer.tsx [Client Component SSR]
+    ./components/Layout/Footer.tsx [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:23:20.972] Server  LOG      ✓ Compiled in 341ms
+[00:23:39.666] Server  LOG      ✓ Compiled in 255ms
+[00:24:03.606] Server  LOG      ✓ Compiled in 221ms
+[00:24:25.593] Server  LOG      ✓ Compiled in 265ms
+[00:24:42.603] Server  LOG      ✓ Compiled in 404ms
+[00:24:57.327] Server  LOG      ✓ Compiled in 376ms
+[00:25:10.407] Server  LOG      ✓ Compiled in 253ms
+[00:26:48.545] Server  LOG      ✓ Compiled in 826ms
+[00:27:09.195] Server  LOG      ✓ Compiled in 758ms
+[00:28:10.793] Server  LOG      ✓ Compiled in 1024ms
+[00:28:17.388] Server  LOG      ✓ Compiled in 234ms
+[00:28:33.323] Server  LOG      ✓ Compiled in 384ms
+[00:29:25.033] Server  LOG      ✓ Compiled in 241ms
+[00:30:39.493] Server  LOG      ✓ Compiled in 859ms
+[00:31:05.641] Server  LOG      ✓ Compiled in 8.9s
+[00:31:44.612] Server  LOG      ✓ Compiled in 2.3s
+[00:32:00.437] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:01.814] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <SegmentViewNode type="layout" pagePath="layout.tsx">
+      <SegmentTrieNode>
+      <link>
+      <script>
+      <script>
+      <script>
+      <RootLayout>
+        <html lang="en">
+          <body className="inter_5901...">
+            <Providers>
+              <LanguageProvider>
+                <ShopProvider>
+                  <div className="flex flex-...">
+                    <Header>
+                    <main>
+                    <Footer>
+                      <footer className="bg-black t...">
+                        <div className="container ...">
+                          <div className="grid grid-...">
+                            <div>
+                              <h3>
+                              <p className="text-gray-400 text-sm leading-relaxed">
++                               Wir definieren Luxus für das moderne Zeitalter. Unsere Kollektionen vereinen zeitlose E...
+-                               Defining luxury for the modern era. Our collections blend timeless elegance with contem...
+                            ...
+                          ...
+
+[00:33:09.333] Server  LOG      ✓ Compiled in 30.1s
+[00:40:03.865] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:38.676] Server  LOG      ✓ Compiled in 29.5s
+[00:49:24.766] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:38.019] Server  LOG      ○ Compiling /login ...
+[00:50:26.893] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:28.835] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
